@@ -15,12 +15,12 @@
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nata+Sans:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Mr+Dafoe&family=Nata+Sans:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#272727; --soft:#55595c; --muted:#8a8f93; --line:#E6E6E3;
   --green:#014A45; --navy:#1F2D3C; --btn:#1A440D; --btn-2:#2F6A1E;
-  --orange:#C4531F; --orange-l:#F3E3DA; --lime:#C9F0A8; --paper:#fff; --bg:#F4F4F2;
+  --orange:#C4531F; --terra:#A03B0F; --orange-l:#F3E3DA; --lime:#C9F0A8; --paper:#fff; --bg:#F4F4F2;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
@@ -49,20 +49,22 @@ section{padding:clamp(60px,8vw,104px) 0}
 .logo small{display:block;font:500 9px Montserrat;color:var(--soft);margin-top:3px}
 .bar .btn{padding:10px 22px;font-size:15px;box-shadow:none}
 
-.hero{background:linear-gradient(110deg,#fff 30%,#ECECEA);padding:clamp(36px,6vw,72px) 0 0;overflow:hidden}
-.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:end}
-.kicker{color:var(--soft);font:500 clamp(18px,2vw,22px) "Nata Sans",sans-serif}
-.hero h1{font-size:clamp(44px,6.4vw,76px);color:var(--orange);margin:6px 0 18px}
-.hero h1 span{color:var(--ink)}
-.hero .sub{font-size:clamp(17px,1.9vw,21px);color:var(--ink);margin:0 0 22px}
-.facts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
-.facts span{border:1.5px solid var(--orange);border-radius:50px;padding:8px 16px;font-size:15px;background:#fff}
-.facts span b{color:var(--orange)}
-.hero-cta{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding-bottom:clamp(40px,6vw,80px)}
-.hero-cta small{color:var(--muted);font-size:14px;line-height:1.4}
-.hero .ph{justify-self:center;max-width:420px;position:relative}
-.hero .ph::before{content:"";position:absolute;left:8%;right:8%;bottom:0;height:72%;background:var(--green);border-radius:220px 220px 0 0;z-index:0}
-.hero .ph img{position:relative;z-index:1}
+.hero{background:#fff;padding:clamp(70px,8vw,110px) 0 clamp(40px,5vw,64px)}
+.panel{position:relative;background:var(--terra);border-radius:6px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);min-height:clamp(440px,38vw,520px)}
+.panel .ph{position:relative}
+.panel .ph img{position:absolute;left:0;bottom:0;height:calc(100% + clamp(50px,6vw,90px));width:auto;max-width:none}
+.panel .txt{padding:clamp(32px,4vw,56px) clamp(24px,4vw,60px) clamp(32px,4vw,52px) 0;color:#fff;align-self:center}
+.script{font:400 clamp(40px,4.6vw,64px)/1 "Mr Dafoe",cursive;color:#F1C9B6;transform:rotate(-6deg);transform-origin:left;margin:0 0 14px}
+.kicker{color:#F6DED2;font:500 clamp(16px,1.6vw,19px) "Nata Sans",sans-serif;letter-spacing:.02em}
+.hero h1{font-size:clamp(38px,4.4vw,60px);color:#fff;margin:6px 0 14px}
+.hero h1 span{color:#F1C9B6}
+.hero .sub{font-size:clamp(16px,1.6vw,19px);color:#FBEDE6;margin:0 0 20px;max-width:520px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.facts span{border:1.5px solid rgba(255,255,255,.55);border-radius:50px;padding:7px 14px;font-size:14.5px;color:#fff}
+.facts span b{color:#fff}
+.hero-cta{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.hero-cta small{color:#F6DED2;font-size:13.5px;line-height:1.4}
+.btn.white{background:#fff;color:var(--terra);box-shadow:0 8px 22px rgba(0,0,0,.18)}
 
 .intro{text-align:center}
 .ava{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:top;margin:0 auto 22px;outline:1.5px solid var(--orange);outline-offset:8px;background:#ddd}
@@ -158,8 +160,12 @@ footer b{color:#fff;font:500 20px "Nata Sans"}
 .mob-cta{display:none}
 
 @media (max-width:860px){
-  .hero .grid,.prog,.res,.final,.tariffs,.gift{grid-template-columns:1fr}
-  .hero .ph{max-width:300px;margin-top:-6px}
+  .prog,.res,.final,.tariffs,.gift{grid-template-columns:1fr}
+  .hero{padding-top:24px}
+  .panel{grid-template-columns:1fr;min-height:0}
+  .panel .txt{padding:30px 22px 8px;order:-1}
+  .panel .ph{height:400px;overflow:hidden;border-radius:0 0 6px 6px}
+  .panel .ph img{left:50%;transform:translateX(-50%);height:420px}
   .pills{grid-template-columns:1fr}
   .stats{grid-template-columns:1fr 1fr;gap:26px 14px}
   .why{grid-template-columns:1fr;text-align:center}
@@ -181,22 +187,25 @@ footer b{color:#fff;font:500 20px "Nata Sans"}
 </header>
 
 <section class="hero">
-  <div class="wrap grid">
-    <div>
-      <div class="kicker">Групповое наставничество · 8 недель</div>
-      <h1>К лучшей версии себя <span>10.0</span></h1>
-      <p class="sub">Хватит постоянно худеть. Пора научиться жить в теле, в котором тебе комфортно.</p>
-      <div class="facts">
-        <span>Старт — <b>4 декабря</b></span>
-        <span><b>8 недель</b> работы</span>
-        <span>от <b>200 €</b> / месяц</span>
-      </div>
-      <div class="hero-cta">
-        <a class="btn js-anketa" href="#">Заполнить анкету</a>
-        <small>Бронирование места — 50 €,<br>входит в стоимость программы</small>
+  <div class="wrap">
+    <div class="panel">
+      <div class="ph"><img src="img/hero.webp" alt="Виктория Камышева" width="477" height="852"></div>
+      <div class="txt">
+        <div class="script">Resource Academy</div>
+        <div class="kicker">Групповое наставничество · 8 недель</div>
+        <h1>К лучшей версии себя <span>10.0</span></h1>
+        <p class="sub">Хватит постоянно худеть. Пора научиться жить в теле, в котором тебе комфортно.</p>
+        <div class="facts">
+          <span>Старт — <b>4 декабря</b></span>
+          <span><b>8 недель</b> работы</span>
+          <span>от <b>200 €</b> / месяц</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn white js-anketa" href="#">Заполнить анкету</a>
+          <small>Бронирование места — 50 €,<br>входит в стоимость программы</small>
+        </div>
       </div>
     </div>
-    <div class="ph"><img src="img/hero.webp" alt="Виктория Камышева" width="477" height="852"></div>
   </div>
 </section>
 
