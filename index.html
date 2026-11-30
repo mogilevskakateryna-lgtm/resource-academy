@@ -10,168 +10,201 @@
 <meta property="og:image" content="https://kamyshevaresource.com.ua/img/og.jpg">
 <meta property="og:url" content="https://kamyshevaresource.com.ua/">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#014A45">
+<meta name="theme-color" content="#A03B0F">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Mr+Dafoe&family=Nata+Sans:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Mr+Dafoe&family=Nata+Sans:wght@400;500;600;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
 <style>
+/* Палитра Resource Academy — как в гайдах и каруселях Виктории */
 :root{
-  --ink:#272727; --soft:#55595c; --muted:#8a8f93; --line:#E6E6E3;
-  --green:#014A45; --navy:#1F2D3C; --btn:#1A440D; --btn-2:#2F6A1E;
-  --orange:#C4531F; --terra:#A03B0F; --orange-l:#F3E3DA; --lime:#C9F0A8; --paper:#fff; --bg:#F4F4F2;
+  --terra:#A03B0F; --terra-d:#90340D; --orange:#EF5C1D; --teal:#014A45; --mark:#C5FDB5; --mark-ink:#1A440D;
+  --rose:#D8A48C; --brown:#593C31; --bg:#F4F4F3; --paper:#fff; --ink:#2B2522; --soft:#5E5550; --muted:#9A908A; --line:#E7E1DC;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--paper);color:var(--ink);font:500 17px/1.6 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Nata Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-h1,h2,h3{font-family:"Nata Sans",Montserrat,sans-serif;font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
-h2{font-size:clamp(28px,3.8vw,42px)}
-section{padding:clamp(60px,8vw,104px) 0}
+h1,h2,h3{font-family:"Nata Sans",sans-serif;font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);color:var(--ink)}
+section{padding:clamp(60px,8vw,100px) 0}
 .center{text-align:center}
+.kick{font-size:15px;color:var(--muted);margin-bottom:8px;text-transform:lowercase}
 .sub{color:var(--soft);font-size:clamp(16px,1.6vw,18px);max-width:720px}
 .center .sub,.sub.center{margin-left:auto;margin-right:auto}
-.acc{color:var(--orange)}
-.tag{display:inline-block;background:var(--orange-l);color:var(--orange);font-size:13px;font-weight:600;padding:4px 10px;border-radius:6px}
-.btn{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(180deg,var(--btn-2),var(--btn));color:#fff;text-decoration:none;font:500 18px "Nata Sans",Montserrat,sans-serif;padding:16px 34px;border-radius:50px;box-shadow:0 8px 22px rgba(26,68,13,.28);transition:transform .15s,box-shadow .2s;white-space:nowrap}
-.btn:hover{transform:translateY(-1px);box-shadow:0 12px 28px rgba(26,68,13,.34)}
-.dark{color:#fff}
-.dark .sub{color:#D6E2E0}
-.g{background:var(--green)}
-.n{background:var(--navy)}
+.red{color:var(--terra)}
+mark{background:var(--mark);color:var(--mark-ink);padding:0 .25em;border-radius:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--terra);color:#fff;text-decoration:none;font:600 17px "Nata Sans",sans-serif;padding:16px 34px;border-radius:50px;box-shadow:0 10px 24px rgba(160,59,15,.25);transition:background .2s,transform .15s;white-space:nowrap}
+.btn:hover{background:var(--terra-d);transform:translateY(-1px)}
+.btn.light{background:#fff;color:var(--terra);box-shadow:0 10px 24px rgba(0,0,0,.15)}
+.btn.light:hover{background:#FBF1EC}
+.corners{position:relative;padding:14px 26px}
+.corners::before,.corners::after{content:"";position:absolute;top:0;bottom:0;width:12px;border:2px solid var(--orange)}
+.corners::before{left:0;border-right:0}
+.corners::after{right:0;border-left:0}
 
-.bar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;gap:12px}
-.logo{font:500 21px "Nata Sans",sans-serif;line-height:1}
-.logo small{display:block;font:500 9px Montserrat;color:var(--soft);margin-top:3px}
+/* планка */
+.bar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;height:62px;gap:12px}
+.logo{font:600 14px/1.1 Montserrat,sans-serif;letter-spacing:.22em;color:var(--brown)}
+.logo small{display:block;font:500 10px Montserrat;letter-spacing:.06em;color:var(--muted);margin-top:4px}
 .bar .btn{padding:10px 22px;font-size:15px;box-shadow:none}
 
-.hero{background:#fff;padding:clamp(70px,8vw,110px) 0 clamp(40px,5vw,64px)}
-.panel{position:relative;background:var(--terra);border-radius:6px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);min-height:clamp(440px,38vw,520px)}
-.panel .ph{position:relative}
-.panel .ph img{position:absolute;left:0;bottom:0;height:calc(100% + clamp(50px,6vw,90px));width:auto;max-width:none}
-.panel .txt{padding:clamp(32px,4vw,56px) clamp(24px,4vw,60px) clamp(32px,4vw,52px) 0;color:#fff;align-self:center}
-.script{font:400 clamp(40px,4.6vw,64px)/1 "Mr Dafoe",cursive;color:#F1C9B6;transform:rotate(-6deg);transform-origin:left;margin:0 0 14px}
-.kicker{color:#F6DED2;font:500 clamp(16px,1.6vw,19px) "Nata Sans",sans-serif;letter-spacing:.02em}
-.hero h1{font-size:clamp(38px,4.4vw,60px);color:#fff;margin:6px 0 14px}
-.hero h1 span{color:#F1C9B6}
-.hero .sub{font-size:clamp(16px,1.6vw,19px);color:#FBEDE6;margin:0 0 20px;max-width:520px}
-.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
-.facts span{border:1.5px solid rgba(255,255,255,.55);border-radius:50px;padding:7px 14px;font-size:14.5px;color:#fff}
-.facts span b{color:#fff}
-.hero-cta{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-.hero-cta small{color:#F6DED2;font-size:13.5px;line-height:1.4}
-.btn.white{background:#fff;color:var(--terra);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+/* обложка */
+.cover{background:linear-gradient(160deg,#FFFFFF 0%,#F6F4F1 55%,#ECE8E3 100%);padding:clamp(40px,6vw,76px) 0}
+.cover .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4vw,56px);align-items:center}
+.cover h1{font-size:clamp(44px,5.6vw,72px);letter-spacing:-.01em;line-height:1.02}
+.cover h1 .l1{color:var(--terra-d);display:block}
+.cover h1 .l2{color:var(--terra);display:block}
+.badge{display:inline-block;background:var(--terra);color:#fff;font-weight:600;font-size:16px;padding:8px 18px;border-radius:8px;transform:rotate(-3deg);margin:22px 0 20px;box-shadow:0 8px 18px rgba(160,59,15,.2)}
+.cover .corners{font-size:clamp(17px,1.7vw,20px);color:var(--ink);max-width:500px;margin:0 0 26px}
+.cover-cta{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.cover-cta small{color:var(--muted);font-size:14px;line-height:1.4}
+.plate{position:relative;background:var(--terra);border-radius:18px;padding:30px 24px 26px;min-height:440px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.cards{position:relative;height:300px;margin-bottom:14px}
+.cards img{position:absolute;width:42%;aspect-ratio:3/4;object-fit:cover;border:6px solid #fff;border-radius:6px;box-shadow:0 14px 30px rgba(0,0,0,.28)}
+.cards img:nth-child(1){left:2%;top:26px;transform:rotate(-7deg)}
+.cards img:nth-child(2){left:29%;top:0;transform:rotate(2deg);z-index:2}
+.cards img:nth-child(3){right:2%;top:30px;transform:rotate(8deg)}
+.plate .who{color:#F7E3D9;font-size:15px}
+.plate .who b{color:#fff;font-weight:600}
+.script{font:400 clamp(40px,4.4vw,56px)/1 "Mr Dafoe",cursive;color:var(--rose)}
+.nick{color:#F7E3D9;font-size:14px;margin-top:4px}
 
-.intro{text-align:center}
-.ava{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:top;margin:0 auto 22px;outline:1.5px solid var(--orange);outline-offset:8px;background:#ddd}
-.intro p{max-width:760px;margin:0 auto;font-size:clamp(17px,1.9vw,20px)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px}
-.stats b{display:block;color:var(--lime);font:500 clamp(30px,4vw,44px) "Nata Sans",sans-serif;line-height:1.1}
-.stats span{font-size:15px;color:#D6E2E0}
+/* полоса с цифрами */
+.stats{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}
+.stats b{display:block;color:var(--terra);font:600 clamp(30px,3.6vw,42px)/1.1 "Nata Sans",sans-serif}
+.stats span{font-size:15px;color:var(--soft)}
 
-.pills{display:grid;grid-template-columns:1fr 1fr;gap:14px 22px;margin-top:40px}
-.pills div{border:1.5px solid var(--orange);border-radius:50px;padding:15px 24px;font-size:16px}
-.why{margin-top:46px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;background:rgba(255,255,255,.07);border-radius:22px;padding:26px 30px}
-.why img{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:top;background:#ccc}
-.why h3{font-size:22px;color:var(--lime);margin-bottom:6px}
-.why p{margin:0;color:#D6E2E0;font-size:16px}
+/* узнаёшь себя */
+.pills{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin-top:38px}
+.pills div{background:var(--paper);border:1.5px solid var(--orange);border-radius:14px;padding:15px 20px 15px 46px;font-size:16px;position:relative}
+.pills div::before{content:"";position:absolute;left:18px;top:21px;width:12px;height:12px;border-radius:50%;background:var(--orange)}
+.lead-box{margin-top:34px;background:var(--teal);color:#fff;border-radius:18px;padding:30px 34px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}
+.lead-box img{width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:top;border:3px solid rgba(255,255,255,.7)}
+.lead-box h3{font-size:24px;margin-bottom:8px}
+.lead-box p{margin:0;color:#D5E4E2}
 
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:44px}
-.card{position:relative;overflow:hidden;border:1.5px solid #E7B9A3;border-radius:6px;padding:30px 28px 70px;background:#fff}
-.card.g{border-color:var(--green);color:#fff;background:var(--green)}
-.card .num{font-size:14px;color:var(--muted)}
-.card.g .num{color:#9FC1BC}
-.card h3{font-size:28px;margin:6px 0 14px}
-.card p{margin:0;font-size:16px;color:var(--soft)}
-.card.g p{color:#D6E2E0}
-.card .wm{position:absolute;right:18px;bottom:-24px;font:600 120px/1 "Nata Sans",sans-serif;color:#E9ECE8;pointer-events:none}
-.card.g .wm{color:rgba(255,255,255,.07)}
+/* направления */
+.dirs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:40px}
+.dir{background:var(--paper);border:1.5px solid var(--orange);border-radius:16px;padding:26px 26px 28px}
+.dir.t{background:var(--teal);border-color:var(--teal);color:#fff}
+.dir .n{font-size:14px;color:var(--orange);font-weight:600}
+.dir.t .n{color:var(--rose)}
+.dir h3{font-size:24px;margin:6px 0 10px;color:var(--terra)}
+.dir.t h3{color:#fff}
+.dir p{margin:0;font-size:16px;color:var(--soft)}
+.dir.t p{color:#D5E4E2}
 
-.prog{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,70px);align-items:center}
-.prog .ph img{border-radius:6px;filter:grayscale(1)}
-.inc{list-style:none;padding:0;margin:28px 0 0}
-.inc li{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
-.inc li i{font-style:normal;width:52px;height:52px;border-radius:50%;background:var(--orange-l);color:var(--orange);display:grid;place-items:center;font:600 20px "Nata Sans",sans-serif}
+/* программа */
+.prog{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,64px);align-items:center}
+.prog .ph img{border-radius:16px;filter:grayscale(1)}
+.inc{list-style:none;padding:0;margin:24px 0 0}
+.inc li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.inc li i{font-style:normal;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--orange);color:var(--terra);display:grid;place-items:center;font-weight:700}
 .inc li b{display:block;font-weight:600}
 .inc li span{color:var(--soft);font-size:15px}
 
-.zoom{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:40px}
-.zoom div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:22px 24px;font-size:16px;color:#D6E2E0}
+/* zoom */
+.zoom-sec{background:var(--terra);color:#fff}
+.zoom-sec h2{color:#fff}
+.zoom-sec .sub{color:#F7E3D9}
+.zoom-sec .kick{color:var(--rose)}
+.zoom{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-top:36px}
+.zoom div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:20px 22px;font-size:16px;color:#F7E3D9}
 .zoom b{display:block;color:#fff;font-weight:600}
-.quote{margin:40px auto 0;max-width:760px;text-align:center;font:500 clamp(19px,2.2vw,24px)/1.4 "Nata Sans",sans-serif;color:var(--lime)}
+.zoom-sec .corners{margin:36px auto 0;max-width:760px;text-align:center;font-size:clamp(18px,2vw,22px);color:#fff}
+.zoom-sec .corners::before,.zoom-sec .corners::after{border-color:var(--rose)}
 
-.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:44px}
-.mem{border:1.5px solid var(--line);border-radius:6px;padding:24px;background:#fff}
-.mem b{color:var(--orange);font:500 14px Montserrat}
-.mem h3{font-size:22px;margin:6px 0 10px}
+/* команда */
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:40px}
+.mem{background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:22px 24px}
+.mem b{color:var(--orange);font-size:14px}
+.mem h3{font-size:21px;margin:4px 0 8px;color:var(--terra)}
 .mem p{margin:0;font-size:15px;color:var(--soft)}
-.mem.lead{background:var(--green);border-color:var(--green);color:#fff}
-.mem.lead b{color:var(--lime)}
-.mem.lead p{color:#D6E2E0}
+.mem.me{background:var(--teal);border-color:var(--teal)}
+.mem.me b{color:var(--rose)}
+.mem.me h3{color:#fff}
+.mem.me p{color:#D5E4E2}
 
-.res{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:start}
-.check{list-style:none;padding:0;margin:26px 0 0}
-.check li{position:relative;padding:11px 0 11px 38px;font-size:16px}
-.check li::before{content:"";position:absolute;left:0;top:13px;width:24px;height:24px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 12.4l3.2 3.2L17 9' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/24px no-repeat}
-.gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
-.gallery img{flex:none;width:min(80%,340px);border-radius:6px;scroll-snap-align:start}
+/* результаты */
+.res{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:start}
+.check{list-style:none;padding:0;margin:24px 0 0}
+.check li{position:relative;padding:10px 0 10px 36px;font-size:16px}
+.check li::before{content:"";position:absolute;left:0;top:13px;width:20px;height:20px;border:2px solid var(--orange);border-radius:4px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.4l3 3 6.5-7' fill='none' stroke='%23A03B0F' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.gallery img{flex:none;width:min(80%,330px);border-radius:12px;scroll-snap-align:start}
 .gal-nav{display:flex;gap:10px;margin-top:10px}
-.gal-nav button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;font-size:18px;cursor:pointer}
+.gal-nav button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--terra);color:var(--terra);background:#fff;font-size:18px;cursor:pointer}
 .note{font-size:13px;color:var(--muted);margin-top:8px}
 
-.price-sec{position:relative;background:#272727 url(img/fringe.webp) center 20%/cover;color:#fff}
-.price-sec::before{content:"";position:absolute;inset:0;background:rgba(39,39,39,.72)}
-.price-sec .wrap{position:relative}
-.tariffs{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
-.tar{border:1px solid rgba(255,255,255,.55);padding:clamp(26px,3.4vw,40px);text-align:center;display:flex;flex-direction:column;background:rgba(39,39,39,.35)}
-.tar.hot{border-color:var(--orange);background:rgba(39,39,39,.85)}
-.tar h3{font-size:clamp(24px,2.6vw,30px)}
-.tar .who{color:#cfcfcf;font-size:15px;margin:8px 0 20px}
-.tar .pr{font:500 clamp(34px,4vw,46px) "Nata Sans",sans-serif;line-height:1.1}
-.tar .pr small{font-size:17px;color:#cfcfcf}
-.tar .pr2{color:#cfcfcf;margin:4px 0 22px}
+/* тарифы */
+.tariffs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.tar{border-radius:18px;padding:clamp(26px,3.4vw,38px);text-align:center;display:flex;flex-direction:column;color:#fff}
+.tar.a{background:var(--terra)}
+.tar.b{background:var(--teal)}
+.tar .lbl{display:inline-block;align-self:center;background:#fff;color:var(--terra);font-size:13px;font-weight:600;padding:4px 12px;border-radius:6px}
+.tar.b .lbl{color:var(--teal)}
+.tar h3{font-size:clamp(23px,2.5vw,28px);margin-top:14px}
+.tar .who{color:rgba(255,255,255,.82);font-size:15px;margin:8px 0 20px}
+.tar .pr{font:700 clamp(36px,4vw,46px)/1.1 "Nata Sans",sans-serif}
+.tar .pr small{font-size:17px;font-weight:400;opacity:.8}
+.tar .pr2{opacity:.82;margin:4px 0 20px}
 .tar ul{list-style:none;padding:0;margin:0 auto 26px;text-align:left;max-width:320px;flex:1}
-.tar li{padding:7px 0 7px 26px;position:relative;font-size:15.5px}
-.tar li::before{content:"✓";position:absolute;left:0;color:var(--lime)}
-.terms{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-top:28px;font-size:15px;color:#e5e5e5}
-.terms span::before{content:"• ";color:var(--orange)}
+.tar li{padding:7px 0 7px 26px;position:relative;font-size:15.5px;border-top:1px solid rgba(255,255,255,.18)}
+.tar li::before{content:"✓";position:absolute;left:2px;color:var(--rose)}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:22px}
+.terms div{background:var(--paper);border:1.5px solid var(--orange);border-radius:14px;padding:16px 18px;text-align:center;font-size:15px;color:var(--soft)}
+.terms b{display:block;color:var(--terra);font-size:16px}
+.diff{margin-top:22px;text-align:center;font-weight:600;color:var(--terra)}
 
-.gift{display:grid;grid-template-columns:1fr .5fr;gap:30px;align-items:center;border:1.5px solid var(--orange);border-radius:6px;padding:clamp(26px,4vw,44px);background:#fff}
-.gift ul{margin:16px 0 0;padding-left:20px}
-.gift li{margin:6px 0}
-.gift .ph img{border-radius:6px;max-height:340px;margin:0 auto}
+/* подарок */
+.gift{background:var(--paper);border:1.5px solid var(--orange);border-radius:18px;padding:clamp(26px,4vw,44px)}
+.gift ul{margin:16px 0 0;padding:0;list-style:none}
+.gift li{position:relative;padding:8px 0 8px 32px}
+.gift li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;border-radius:50%;background:var(--orange)}
 
-.faq{max-width:820px;margin:40px auto 0}
+/* вопросы */
+.faq{max-width:820px;margin:36px auto 0}
 .faq details{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0;font-size:17px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0;font-size:17px;font-weight:600}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:22px;line-height:1}
+.faq summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;font-size:22px;line-height:1}
 .faq details[open] summary::after{content:"−"}
 .faq details p{margin:0 0 20px;color:var(--soft);font-size:16px}
 
-.final{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,70px);align-items:center}
-.final .ph img{border-radius:6px}
-footer{background:var(--navy);color:#B8C2CC;padding:34px 0 96px;font-size:14px;text-align:center}
-footer b{color:#fff;font:500 20px "Nata Sans"}
+/* финал — как в гайде */
+.final{padding-top:clamp(100px,10vw,130px)}
+.fin{position:relative;background:var(--terra);border-radius:20px;color:#fff;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);min-height:420px}
+.fin .ph{position:relative}
+.fin .ph img{position:absolute;left:4%;bottom:0;height:calc(100% + 80px);width:auto;max-width:none}
+.fin .txt{padding:clamp(30px,4vw,52px) clamp(24px,4vw,56px) clamp(30px,4vw,48px) 0;align-self:center}
+.fin h2{color:#fff}
+.fin p{color:#F7E3D9;margin:16px 0}
+.fin .strong{color:#fff;font-weight:600}
+.fin .script{margin:10px 0 2px}
+
+footer{padding:34px 0 96px;text-align:center;font-size:14px;color:var(--muted)}
+footer .logo{display:inline-block}
 .mob-cta{display:none}
 
 @media (max-width:860px){
-  .prog,.res,.final,.tariffs,.gift{grid-template-columns:1fr}
-  .hero{padding-top:24px}
-  .panel{grid-template-columns:1fr;min-height:0}
-  .panel .txt{padding:30px 22px 8px;order:-1}
-  .panel .ph{height:400px;overflow:hidden;border-radius:0 0 6px 6px}
-  .panel .ph img{left:50%;transform:translateX(-50%);height:420px}
+  .cover .grid,.prog,.res,.tariffs,.fin{grid-template-columns:1fr}
+  .plate{min-height:0}
+  .cards{height:250px}
+  .stats .wrap{grid-template-columns:1fr 1fr;gap:24px 12px}
   .pills{grid-template-columns:1fr}
-  .stats{grid-template-columns:1fr 1fr;gap:26px 14px}
-  .why{grid-template-columns:1fr;text-align:center}
-  .why img{margin:0 auto}
+  .lead-box{grid-template-columns:1fr;text-align:center}
+  .lead-box img{margin:0 auto}
   .bar .btn{display:none}
-  .gift .ph{display:none}
+  .fin .txt{padding:28px 22px 8px;order:-1}
+  .fin .ph{height:380px;overflow:hidden;border-radius:0 0 20px 20px}
+  .fin .ph img{left:50%;transform:translateX(-50%);height:400px}
+  .final{padding-top:60px}
   .mob-cta{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:30}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
@@ -181,50 +214,48 @@ footer b{color:#fff;font:500 20px "Nata Sans"}
 
 <header class="bar">
   <div class="wrap">
-    <div class="logo">Resource Academy<small>by Viktoriya Kamysheva</small></div>
+    <div class="logo">RESOURCE ACADEMY<small>by Viktoriia Kamysheva</small></div>
     <a class="btn js-anketa" href="#">Заполнить анкету</a>
   </div>
 </header>
 
-<section class="hero">
-  <div class="wrap">
-    <div class="panel">
-      <div class="ph"><img src="img/hero.webp" alt="Виктория Камышева" width="477" height="852"></div>
-      <div class="txt">
-        <div class="script">Resource Academy</div>
-        <div class="kicker">Групповое наставничество · 8 недель</div>
-        <h1>К лучшей версии себя <span>10.0</span></h1>
-        <p class="sub">Хватит постоянно худеть. Пора научиться жить в теле, в котором тебе комфортно.</p>
-        <div class="facts">
-          <span>Старт — <b>4 декабря</b></span>
-          <span><b>8 недель</b> работы</span>
-          <span>от <b>200 €</b> / месяц</span>
-        </div>
-        <div class="hero-cta">
-          <a class="btn white js-anketa" href="#">Заполнить анкету</a>
-          <small>Бронирование места — 50 €,<br>входит в стоимость программы</small>
-        </div>
+<section class="cover">
+  <div class="wrap grid">
+    <div>
+      <div class="kick">групповое наставничество · 8 недель</div>
+      <h1><span class="l1">К лучшей версии</span><span class="l2">себя 10.0</span></h1>
+      <div class="badge">Старт — 4 декабря</div>
+      <p class="corners">Хватит постоянно худеть. Пора научиться жить в теле, в котором тебе комфортно.</p>
+      <div class="cover-cta">
+        <a class="btn js-anketa" href="#">Заполнить анкету</a>
+        <small>от 200 € / месяц<br>бронь места — 50 €, входит в стоимость</small>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="n dark intro">
-  <div class="wrap">
-    <img class="ava" src="img/tank.webp" alt="Виктория Камышева">
-    <p>8 недель работы с <span class="acc">питанием, привычками, мышлением и отношением к себе.</span> Не временный контроль, а навыки, с которыми ты сможешь поддерживать результат самостоятельно.</p>
-    <div class="stats">
-      <div><b>8 недель</b><span>ежедневной поддержки</span></div>
-      <div><b>6</b><span>живых Zoom-разборов со мной</span></div>
-      <div><b>7</b><span>специалистов в команде</span></div>
-      <div><b>12</b><span>видеоуроков с базой знаний</span></div>
+    <div class="plate">
+      <div class="cards">
+        <img src="img/studio.webp" alt="">
+        <img src="img/fringe.webp" alt="Виктория Камышева">
+        <img src="img/window.webp" alt="">
+      </div>
+      <div class="who"><b>Виктория Камышева</b> · нутрициолог · Food Relationship Expert</div>
+      <div class="script">Resource Academy</div>
+      <div class="nick">@kamysheva_vi</div>
     </div>
   </div>
 </section>
 
-<section class="g dark">
+<div class="stats">
   <div class="wrap">
-    <h2 class="center">Узнаёшь себя?</h2>
+    <div><b>8 недель</b><span>ежедневной поддержки</span></div>
+    <div><b>6</b><span>живых Zoom-разборов со мной</span></div>
+    <div><b>7</b><span>специалистов в команде</span></div>
+    <div><b>12</b><span>видеоуроков с базой знаний</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="center"><div class="kick">для кого программа</div><h2>Узнаёшь себя?</h2></div>
     <p class="sub center" style="margin-top:14px">Ты уже столько раз пыталась похудеть. И самое обидное — ты действительно стараешься.</p>
     <div class="pills">
       <div>Начинаешь с понедельника, но снова возвращаешься к старым привычкам</div>
@@ -234,8 +265,8 @@ footer b{color:#fff;font:500 20px "Nata Sans"}
       <div>Устала от постоянных ограничений и чувства вины</div>
       <div>Хочется изменений, но не знаешь, с чего начать</div>
     </div>
-    <div class="why">
-      <img src="img/blouse.webp" alt="">
+    <div class="lead-box">
+      <img src="img/fringe.webp" alt="Виктория Камышева">
       <div>
         <h3>Возможно, дело не в силе воли</h3>
         <p>Если за едой стоят стресс, усталость, привычные реакции и страх набрать вес, одних знаний недостаточно. Устойчивый результат — это ещё и про поведение, привычки и мышление. И именно с этим мы будем работать.</p>
@@ -244,27 +275,27 @@ footer b{color:#fff;font:500 20px "Nata Sans"}
   </div>
 </section>
 
-<section>
+<section style="background:var(--paper)">
   <div class="wrap">
-    <h2 class="center">Что мы будем менять</h2>
-    <p class="sub center" style="margin-top:14px">Можно снижать вес, есть любимую еду, наслаждаться жизнью и при этом заботиться о своём теле. Я хочу научить тебя именно этому.</p>
-    <div class="cards">
-      <div class="card"><div class="num">01</div><h3>Питание</h3><p>Научимся составлять полноценный рацион без жёстких диет и постоянного подсчёта калорий.</p><div class="wm">Пи</div></div>
-      <div class="card g"><div class="num">02</div><h3>Пищевое поведение</h3><p>Разберёмся с перееданиями, тягой к сладкому, ограничениями и эмоциональными триггерами.</p><div class="wm">По</div></div>
-      <div class="card"><div class="num">03</div><h3>Мышление</h3><p>Исследуем убеждения и привычные сценарии, которые мешают двигаться к цели.</p><div class="wm">Мы</div></div>
-      <div class="card g"><div class="num">04</div><h3>Тело</h3><p>Добавим посильную физическую активность, будем поддерживать мышечную массу и работать над физической формой.</p><div class="wm">Те</div></div>
-      <div class="card"><div class="num">05</div><h3>Отношение к себе</h3><p>Будем учиться заботиться о себе не через наказания и запреты, а через понимание собственных потребностей.</p><div class="wm">От</div></div>
-      <div class="card g"><div class="num">→</div><h3>Не очередной курс по похудению</h3><p>Мы будем не просто смотреть на твои тарелки, а разбирать реальные ситуации из твоей жизни и постепенно менять привычные реакции.</p><div class="wm">10</div></div>
+    <div class="center"><div class="kick">5 направлений</div><h2>Что мы будем менять</h2></div>
+    <p class="sub center" style="margin-top:14px">Можно снижать вес, есть любимую еду, наслаждаться жизнью и при этом <mark>заботиться о своём теле</mark>. Я хочу научить тебя именно этому.</p>
+    <div class="dirs">
+      <div class="dir"><div class="n">01</div><h3>Питание</h3><p>Научимся составлять полноценный рацион без жёстких диет и постоянного подсчёта калорий.</p></div>
+      <div class="dir t"><div class="n">02</div><h3>Пищевое поведение</h3><p>Разберёмся с перееданиями, тягой к сладкому, ограничениями и эмоциональными триггерами.</p></div>
+      <div class="dir"><div class="n">03</div><h3>Мышление</h3><p>Исследуем убеждения и привычные сценарии, которые мешают двигаться к цели.</p></div>
+      <div class="dir t"><div class="n">04</div><h3>Тело</h3><p>Добавим посильную физическую активность, будем поддерживать мышечную массу и работать над физической формой.</p></div>
+      <div class="dir"><div class="n">05</div><h3>Отношение к себе</h3><p>Будем учиться заботиться о себе не через наказания и запреты, а через понимание собственных потребностей.</p></div>
+      <div class="dir t"><div class="n">главное</div><h3>Не очередной курс по похудению</h3><p>Мы будем не просто смотреть на твои тарелки, а разбирать реальные ситуации из твоей жизни и постепенно менять привычные реакции.</p></div>
     </div>
   </div>
 </section>
 
-<section style="background:var(--bg)">
+<section>
   <div class="wrap prog">
-    <div class="ph"><img src="img/studio.webp" alt="" loading="lazy"></div>
+    <div class="ph"><img src="img/tank.webp" alt="" loading="lazy"></div>
     <div>
-      <span class="tag">2 месяца ежедневной поддержки</span>
-      <h2 style="margin-top:14px">Что входит в программу</h2>
+      <div class="kick">2 месяца ежедневной поддержки</div>
+      <h2>Что входит в программу</h2>
       <ul class="inc">
         <li><i>1</i><div><b>Персональный план питания</b><span>под твой образ жизни, цели и предпочтения</span></div></li>
         <li><i>2</i><div><b>Ежедневная обратная связь</b><span>и корректировки</span></div></li>
@@ -278,10 +309,10 @@ footer b{color:#fff;font:500 20px "Nata Sans"}
   </div>
 </section>
 
-<section class="n dark">
+<section class="zoom-sec">
   <div class="wrap">
-    <h2 class="center"><span class="acc">6</span> личных Zoom-разборов со мной</h2>
-    <p class="sub center" style="margin-top:14px">Одна из самых ценных частей программы. Мы будем не просто обсуждать, что ты ела на завтрак.</p>
+    <div class="center"><div class="kick">самая ценная часть</div><h2>6 личных Zoom-разборов со мной</h2></div>
+    <p class="sub center" style="margin-top:14px">Мы будем не просто обсуждать, что ты ела на завтрак.</p>
     <div class="zoom">
       <div><b>Почему ты возвращаешься</b>к старым привычкам</div>
       <div><b>Какие убеждения мешают</b>снижать вес</div>
@@ -290,16 +321,16 @@ footer b{color:#fff;font:500 20px "Nata Sans"}
       <div><b>Как реагировать на плато,</b>переедания и сложные периоды без самокритики</div>
       <div><b>Как формировать</b>новые привычки и поддерживать результат</div>
     </div>
-    <div class="quote">Моя цель — чтобы ты начала понимать себя, а не просто следовать очередному списку правил.</div>
+    <p class="corners">Моя цель — чтобы ты начала понимать себя, а не просто следовать очередному списку правил.</p>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2 class="center"><span class="acc">7</span> специалистов работают на твой результат</h2>
+    <div class="center"><div class="kick">команда</div><h2><span class="red">7 специалистов</span> работают на твой результат</h2></div>
     <p class="sub center" style="margin-top:14px">Потому что твой результат — это гораздо больше, чем цифра на весах.</p>
     <div class="team">
-      <div class="mem lead"><b>01</b><h3>Виктория Камышева</h3><p>Нутрициолог и наставник. Питание, пищевые привычки, мышление, разборы и стратегия устойчивых изменений.</p></div>
+      <div class="mem me"><b>01</b><h3>Виктория Камышева</h3><p>Нутрициолог и наставник. Питание, пищевые привычки, мышление, разборы и стратегия устойчивых изменений.</p></div>
       <div class="mem"><b>02</b><h3>Куратор-нутрициолог</h3><p>Ежедневная поддержка, индивидуальные рекомендации и корректировки питания.</p></div>
       <div class="mem"><b>03</b><h3>Психолог по РПП</h3><p>Эмоциональное переедание, пищевые срывы, ограничения, чувство вины и отношения с едой.</p></div>
       <div class="mem"><b>04</b><h3>Специалист по психосоматике</h3><p>Влияние стресса, напряжения и убеждений на самочувствие, пищевое поведение и восприятие тела.</p></div>
@@ -310,9 +341,10 @@ footer b{color:#fff;font:500 20px "Nata Sans"}
   </div>
 </section>
 
-<section style="background:var(--bg)">
+<section style="background:var(--paper)">
   <div class="wrap res">
     <div>
+      <div class="kick">результат</div>
       <h2>За 8 недель ты получишь</h2>
       <ul class="check">
         <li>Снижение веса без жёстких ограничений. Ориентир для части участниц — 3–7 кг, в зависимости от исходных данных</li>
@@ -325,6 +357,7 @@ footer b{color:#fff;font:500 20px "Nata Sans"}
       </ul>
     </div>
     <div>
+      <div class="kick">отзывы</div>
       <h3 style="font-size:26px;margin-bottom:16px">Результаты участниц</h3>
       <div class="gallery" id="gal">
         <img src="img/res13-13.jpg" alt="Результаты участниц" loading="lazy">
@@ -337,55 +370,57 @@ footer b{color:#fff;font:500 20px "Nata Sans"}
   </div>
 </section>
 
-<section class="price-sec" id="tariffs">
+<section id="tariffs">
   <div class="wrap">
-    <h2 class="center">Два формата участия</h2>
-    <p class="sub center" style="margin-top:14px;color:#e5e5e5">Главное отличие — кто сопровождает тебя ежедневно.</p>
+    <div class="center"><div class="kick">стоимость</div><h2>Два формата участия</h2></div>
+    <p class="sub center" style="margin-top:14px">Главное отличие — кто сопровождает тебя ежедневно.</p>
     <div class="tariffs">
-      <div class="tar hot">
-        <div><span class="tag">Максимум внимания</span></div>
-        <h3 style="margin-top:14px">Лично со мной</h3>
+      <div class="tar a">
+        <span class="lbl">Максимум внимания</span>
+        <h3>Лично со мной</h3>
         <div class="who">Персональный план питания, рекомендации и ежедневная обратная связь лично от Виктории</div>
         <div class="pr">400 € <small>/ месяц</small></div>
         <div class="pr2">800 € за 8 недель</div>
         <ul><li>Полная программа</li><li>6 Zoom-разборов</li><li>Встречи с экспертами</li><li>12 видеоуроков</li><li>Тренировки и дополнительные материалы</li></ul>
-        <a class="btn js-anketa" href="#">Заполнить анкету</a>
+        <a class="btn light js-anketa" href="#">Заполнить анкету</a>
       </div>
-      <div class="tar">
-        <div><span class="tag">Оптимальный</span></div>
-        <h3 style="margin-top:14px">С куратором + эфирами со мной</h3>
+      <div class="tar b">
+        <span class="lbl">Оптимальный</span>
+        <h3>С куратором + эфирами со мной</h3>
         <div class="who">Та же программа, персональный план питания, ежедневная поддержка и корректировки от куратора</div>
         <div class="pr">200 € <small>/ месяц</small></div>
         <div class="pr2">400 € за 8 недель</div>
         <ul><li>Полная программа</li><li>6 Zoom-разборов</li><li>Встречи с экспертами</li><li>12 видеоуроков</li><li>Тренировки и дополнительные материалы</li></ul>
-        <a class="btn js-anketa" href="#">Заполнить анкету</a>
+        <a class="btn light js-anketa" href="#">Заполнить анкету</a>
       </div>
     </div>
-    <div class="terms"><span>Старт 4 декабря</span><span>Оплату можно разделить на 2–3 части</span><span>Бронирование места — 50 €, входит в стоимость</span><span>Оплата на украинский ФОП или европейскую карту</span></div>
+    <div class="terms">
+      <div><b>Старт 4 декабря</b>8 недель</div>
+      <div><b>Оплата частями</b>можно разделить на 2–3 части</div>
+      <div><b>Бронь места — 50 €</b>входит в стоимость программы</div>
+      <div><b>Способ оплаты</b>украинский ФОП или европейская карта</div>
+    </div>
   </div>
 </section>
 
-<section>
+<section style="padding-top:0">
   <div class="wrap">
     <div class="gift">
-      <div>
-        <span class="tag">Для участниц мини-продукта</span>
-        <h2 style="margin-top:14px">Особенный подарок</h2>
-        <p class="sub" style="margin-top:12px">При выборе любого из двух форматов ты получаешь:</p>
-        <ul>
-          <li>Полноценную индивидуальную консультацию с нутрициологом моей команды</li>
-          <li>Персональный план питания на 14 дней с учётом твоих целей, предпочтений и образа жизни</li>
-        </ul>
-        <p style="margin:18px 0 0"><b>Тебе не придётся ждать старта 4 декабря</b> — мы начнём работать над твоими целями заранее.</p>
-      </div>
-      <div class="ph"><img src="img/suit.webp" alt="" loading="lazy"></div>
+      <div class="kick">для участниц мини-продукта</div>
+      <h2>Особенный <span class="red">подарок</span></h2>
+      <p class="sub" style="margin-top:12px">При выборе любого из двух форматов ты получаешь:</p>
+      <ul>
+        <li>Полноценную индивидуальную консультацию с нутрициологом моей команды</li>
+        <li>Персональный план питания на 14 дней с учётом твоих целей, предпочтений и образа жизни</li>
+      </ul>
+      <p style="margin:16px 0 0"><b>Тебе не придётся ждать старта 4 декабря</b> — мы начнём работать над твоими целями заранее.</p>
     </div>
   </div>
 </section>
 
-<section style="background:var(--bg)">
+<section style="background:var(--paper)">
   <div class="wrap">
-    <h2 class="center">Вопросы</h2>
+    <div class="center"><div class="kick">частые вопросы</div><h2>Вопросы</h2></div>
     <div class="faq">
       <details><summary>Когда старт и сколько длится программа?</summary><p>Стартуем 4 декабря. Продолжительность — 8 недель.</p></details>
       <details><summary>Чем отличаются два формата?</summary><p>Программа одинаковая. Главное отличие — кто сопровождает тебя ежедневно: лично Виктория или её куратор-нутрициолог.</p></details>
@@ -397,20 +432,25 @@ footer b{color:#fff;font:500 20px "Nata Sans"}
   </div>
 </section>
 
-<section>
-  <div class="wrap final">
-    <div>
-      <h2>Может быть, пора выбрать <span class="acc">себя?</span></h2>
-      <p class="sub" style="margin:18px 0">Возможно, на этот раз тебе не нужно начинать очередную диету. Пришло время научиться понимать своё тело, заботиться о себе и перестать жить в постоянной борьбе с едой.</p>
-      <p style="margin:0 0 28px"><b>Не к идеальной версии себя. А к той, которой хорошо в собственном теле и собственной жизни.</b></p>
-      <a class="btn js-anketa" href="#">Заполнить анкету</a>
+<section class="final">
+  <div class="wrap">
+    <div class="fin">
+      <div class="ph"><img src="img/blouse.webp" alt="Виктория Камышева" loading="lazy"></div>
+      <div class="txt">
+        <h2>Может быть, пора выбрать себя?</h2>
+        <p>Возможно, на этот раз тебе не нужно начинать очередную диету. Пришло время научиться понимать своё тело, заботиться о себе и перестать жить в постоянной борьбе с едой.</p>
+        <p class="strong">Не к идеальной версии себя. А к той, которой хорошо в собственном теле и собственной жизни.</p>
+        <a class="btn light js-anketa" href="#">Заполнить анкету</a>
+        <div class="script">Resource Academy</div>
+        <div class="nick" style="color:#F7E3D9">@kamysheva_vi</div>
+      </div>
     </div>
-    <div class="ph"><img src="img/window.webp" alt="" loading="lazy"></div>
   </div>
 </section>
 
 <footer>
-  <b>Resource Academy</b><br>by Viktoriya Kamysheva<br><br>© Resource Academy | Все права защищены
+  <div class="logo">RESOURCE ACADEMY<small>by Viktoriia Kamysheva</small></div>
+  <div style="margin-top:10px">© Resource Academy | Все права защищены</div>
 </footer>
 
 <a class="btn mob-cta js-anketa" href="#">Заполнить анкету</a>
